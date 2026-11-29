@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 248 44" width="248" height="44" fill="none">
+  <rect x="1" y="1" width="246" height="42" rx="6" fill="#EAE2D3" stroke="#756B5E" stroke-width="1.5" />
+  <g transform="translate(18, 12)" stroke="#A82C17" stroke-width="1.45" fill="none">
+    <circle cx="10" cy="10" r="8" />
+    <ellipse cx="10" cy="10" rx="3.8" ry="8" />
+    <line x1="2.2" y1="10" x2="17.8" y2="10" />
+  </g>
+  <text x="46" y="26.5" fill="#181614" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500">jessicaanabella.com</text>
+</svg>

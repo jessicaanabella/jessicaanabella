@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 320" width="880" height="320" fill="none">
+  <defs>
+    <radialGradient id="center-scrim" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#121417" stop-opacity="0.97" />
+      <stop offset="68%" stop-color="#121417" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#121417" stop-opacity="0" />
+    </radialGradient>
+    <path id="lissajous-track" d="M645.06 162.00 L655.51 169.53 L665.37 177.03 L674.61 184.45 L683.21 191.77 L691.15 198.94 L698.39 205.93 L704.93 212.70 L710.74 219.23 L715.81 225.48 L720.12 231.42 L723.66 237.02 L726.43 242.26 L728.41 247.11 L729.60 251.54 L730.00 255.53 L729.60 259.07 L728.41 262.14 L726.43 264.71 L723.66 266.79 L720.12 268.36 L715.81 269.41 L710.74 269.93 L704.93 269.93 L698.39 269.41 L691.15 268.36 L683.21 266.79 L674.61 264.71 L665.37 262.14 L655.51 259.07 L645.06 255.53 L634.05 251.54 L622.50 247.11 L610.46 242.26 L597.95 237.02 L585.00 231.42 L571.66 225.48 L557.95 219.23 L543.93 212.70 L529.61 205.93 L515.06 198.94 L500.29 191.77 L485.37 184.45 L470.31 177.03 L455.18 169.53 L440.00 162.00 L424.82 154.47 L409.69 146.97 L394.63 139.55 L379.71 132.23 L364.94 125.06 L350.39 118.07 L336.07 111.30 L322.05 104.77 L308.34 98.52 L295.00 92.58 L282.05 86.98 L269.54 81.74 L257.50 76.89 L245.95 72.46 L234.94 68.47 L224.49 64.93 L214.63 61.86 L205.39 59.29 L196.79 57.21 L188.85 55.64 L181.61 54.59 L175.07 54.07 L169.26 54.07 L164.19 54.59 L159.88 55.64 L156.34 57.21 L153.57 59.29 L151.59 61.86 L150.40 64.93 L150.00 68.47 L150.40 72.46 L151.59 76.89 L153.57 81.74 L156.34 86.98 L159.88 92.58 L164.19 98.52 L169.26 104.77 L175.07 111.30 L181.61 118.07 L188.85 125.06 L196.79 132.23 L205.39 139.55 L214.63 146.97 L224.49 154.47 L234.94 162.00 L245.95 169.53 L257.50 177.03 L269.54 184.45 L282.05 191.77 L295.00 198.94 L308.34 205.93 L322.05 212.70 L336.07 219.23 L350.39 225.48 L364.94 231.42 L379.71 237.02 L394.63 242.26 L409.69 247.11 L424.82 251.54 L440.00 255.53 L455.18 259.07 L470.31 262.14 L485.37 264.71 L500.29 266.79 L515.06 268.36 L529.61 269.41 L543.93 269.93 L557.95 269.93 L571.66 269.41 L585.00 268.36 L597.95 266.79 L610.46 264.71 L622.50 262.14 L634.05 259.07 L645.06 255.53 L655.51 251.54 L665.37 247.11 L674.61 242.26 L683.21 237.02 L691.15 231.42 L698.39 225.48 L704.93 219.23 L710.74 212.70 L715.81 205.93 L720.12 198.94 L723.66 191.77 L726.43 184.45 L728.41 177.03 L729.60 169.53 L730.00 162.00 L729.60 154.47 L728.41 146.97 L726.43 139.55 L723.66 132.23 L720.12 125.06 L715.81 118.07 L710.74 111.30 L704.93 104.77 L698.39 98.52 L691.15 92.58 L683.21 86.98 L674.61 81.74 L665.37 76.89 L655.51 72.46 L645.06 68.47 L634.05 64.93 L622.50 61.86 L610.46 59.29 L597.95 57.21 L585.00 55.64 L571.66 54.59 L557.95 54.07 L543.93 54.07 L529.61 54.59 L515.06 55.64 L500.29 57.21 L485.37 59.29 L470.31 61.86 L455.18 64.93 L440.00 68.47 L424.82 72.46 L409.69 76.89 L394.63 81.74 L379.71 86.98 L364.94 92.58 L350.39 98.52 L336.07 104.77 L322.05 111.30 L308.34 118.07 L295.00 125.06 L282.05 132.23 L269.54 139.55 L257.50 146.97 L245.95 154.47 L234.94 162.00 L224.49 169.53 L214.63 177.03 L205.39 184.45 L196.79 191.77 L188.85 198.94 L181.61 205.93 L175.07 212.70 L169.26 219.23 L164.19 225.48 L159.88 231.42 L156.34 237.02 L153.57 242.26 L151.59 247.11 L150.40 251.54 L150.00 255.53 L150.40 259.07 L151.59 262.14 L153.57 264.71 L156.34 266.79 L159.88 268.36 L164.19 269.41 L169.26 269.93 L175.07 269.93 L181.61 269.41 L188.85 268.36 L196.79 266.79 L205.39 264.71 L214.63 262.14 L224.49 259.07 L234.94 255.53 L245.95 251.54 L257.50 247.11 L269.54 242.26 L282.05 237.02 L295.00 231.42 L308.34 225.48 L322.05 219.23 L336.07 212.70 L350.39 205.93 L364.94 198.94 L379.71 191.77 L394.63 184.45 L409.69 177.03 L424.82 169.53 L440.00 162.00 L455.18 154.47 L470.31 146.97 L485.37 139.55 L500.29 132.23 L515.06 125.06 L529.61 118.07 L543.93 111.30 L557.95 104.77 L571.66 98.52 L585.00 92.58 L597.95 86.98 L610.46 81.74 L622.50 76.89 L634.05 72.46 L645.06 68.47 L655.51 64.93 L665.37 61.86 L674.61 59.29 L683.21 57.21 L691.15 55.64 L698.39 54.59 L704.93 54.07 L710.74 54.07 L715.81 54.59 L720.12 55.64 L723.66 57.21 L726.43 59.29 L728.41 61.86 L729.60 64.93 L730.00 68.47 L729.60 72.46 L728.41 76.89 L726.43 81.74 L723.66 86.98 L720.12 92.58 L715.81 98.52 L710.74 104.77 L704.93 111.30 L698.39 118.07 L691.15 125.06 L683.21 132.23 L674.61 139.55 L665.37 146.97 L655.51 154.47 L645.06 162.00 L634.05 169.53 L622.50 177.03 L610.46 184.45 L597.95 191.77 L585.00 198.94 L571.66 205.93 L557.95 212.70 L543.93 219.23 L529.61 225.48 L515.06 231.42 L500.29 237.02 L485.37 242.26 L470.31 247.11 L455.18 251.54 L440.00 255.53 L424.82 259.07 L409.69 262.14 L394.63 264.71 L379.71 266.79 L364.94 268.36 L350.39 269.41 L336.07 269.93 L322.05 269.93 L308.34 269.41 L295.00 268.36 L282.05 266.79 L269.54 264.71 L257.50 262.14 L245.95 259.07 L234.94 255.53 L224.49 251.54 L214.63 247.11 L205.39 242.26 L196.79 237.02 L188.85 231.42 L181.61 225.48 L175.07 219.23 L169.26 212.70 L164.19 205.93 L159.88 198.94 L156.34 191.77 L153.57 184.45 L151.59 177.03 L150.40 169.53 L150.00 162.00 L150.40 154.47 L151.59 146.97 L153.57 139.55 L156.34 132.23 L159.88 125.06 L164.19 118.07 L169.26 111.30 L175.07 104.77 L181.61 98.52 L188.85 92.58 L196.79 86.98 L205.39 81.74 L214.63 76.89 L224.49 72.46 L234.94 68.47 L245.95 64.93 L257.50 61.86 L269.54 59.29 L282.05 57.21 L295.00 55.64 L308.34 54.59 L322.05 54.07 L336.07 54.07 L350.39 54.59 L364.94 55.64 L379.71 57.21 L394.63 59.29 L409.69 61.86 L424.82 64.93 L440.00 68.47 L455.18 72.46 L470.31 76.89 L485.37 81.74 L500.29 86.98 L515.06 92.58 L529.61 98.52 L543.93 104.77 L557.95 111.30 L571.66 118.07 L585.00 125.06 L597.95 132.23 L610.46 139.55 L622.50 146.97 L634.05 154.47 L645.06 162.00 Z" />
+  </defs>
+
+  <style>
+    .float-a { animation: driftA 7.4s ease-in-out infinite alternate; }
+    .float-b { animation: driftB 8.9s ease-in-out infinite alternate; }
+    .float-c { animation: driftC 6.8s ease-in-out infinite alternate; }
+    .float-d { animation: driftD 9.6s ease-in-out infinite alternate; }
+    @keyframes driftA {
+      0% { transform: translate(0px, 0px); }
+      100% { transform: translate(4px, -7px); }
+    }
+    @keyframes driftB {
+      0% { transform: translate(0px, 0px); }
+      100% { transform: translate(-5px, 6px); }
+    }
+    @keyframes driftC {
+      0% { transform: translate(0px, 0px); }
+      100% { transform: translate(5px, 5px); }
+    }
+    @keyframes driftD {
+      0% { transform: translate(0px, 0px); }
+      100% { transform: translate(-4px, -6px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .float-a, .float-b, .float-c, .float-d { animation: none !important; }
+    }
+  </style>
+
+  <!-- Archival base plate and double copperplate frame -->
+  <rect x="1" y="1" width="878" height="318" rx="12" fill="#121417" stroke="#7F8792" stroke-width="1.2" />
+  <rect x="12" y="12" width="856" height="296" rx="8" stroke="#7F8792" stroke-width="0.75" opacity="0.55" />
+
+  <!-- Corner compass crosshairs -->
+  <g stroke="#7F8792" stroke-width="0.9" opacity="0.75">
+    <path d="M22 30 H34 M28 24 V36" />
+    <path d="M846 30 H858 M852 24 V36" />
+    <path d="M22 290 H34 M28 284 V296" />
+    <path d="M846 290 H858 M852 284 V296" />
+  </g>
+
+  <!-- Coordinate stamps -->
+  <text x="44" y="34" fill="#B9B1A2" font-family="Georgia, 'Times New Roman', 'Palatino Linotype', serif" font-size="12.5" font-weight="600" letter-spacing="0.8">&#8477;&#179; &#183; &#966;</text>
+  <text x="836" y="34" fill="#B9B1A2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" letter-spacing="1.2" text-anchor="end">JAKARTA</text>
+
+  <!-- Background (3:4:5) Lissajous harmonic track with orbiting cinnabar tracers -->
+  <use href="#lissajous-track" stroke="#D4AA5A" stroke-width="1.25" opacity="0.34" />
+  <circle r="3.6" fill="#F2765A">
+    <animateMotion dur="18s" repeatCount="indefinite" calcMode="linear">
+      <mpath href="#lissajous-track" />
+    </animateMotion>
+  </circle>
+  <circle r="2.8" fill="#D4AA5A">
+    <animateMotion dur="18s" begin="-9s" repeatCount="indefinite" calcMode="linear">
+      <mpath href="#lissajous-track" />
+    </animateMotion>
+  </circle>
+
+  <!-- Left mathematical ornaments -->
+  <g class="float-a">
+    <!-- Golden Ratio Fibonacci spiral -->
+    <g transform="translate(46, 72)">
+      <rect x="0" y="0" width="96" height="60" stroke="#7F8792" stroke-width="0.9" opacity="0.55" />
+      <line x1="60" y1="0" x2="60" y2="60" stroke="#7F8792" stroke-width="0.8" opacity="0.45" />
+      <line x1="60" y1="37" x2="96" y2="37" stroke="#7F8792" stroke-width="0.8" opacity="0.45" />
+      <path d="M0 60 A60 60 0 0 1 60 0 A36 36 0 0 1 96 36 A23 23 0 0 1 73 59 A14 14 0 0 1 59 45" stroke="#F2765A" stroke-width="1.4" stroke-linecap="round" />
+    </g>
+  </g>
+
+  <g class="float-b">
+    <!-- Polar rose r = cos(2*theta) -->
+    <path d="M198.00 232.00 L197.91 233.04 L197.64 234.07 L197.18 235.07 L196.56 236.01 L195.76 236.90 L194.81 237.70 L193.70 238.41 L192.46 239.01 L191.08 239.50 L189.60 239.86 L188.01 240.08 L186.34 240.16 L184.60 240.10 L182.81 239.88 L180.99 239.50 L179.15 238.97 L177.32 238.28 L175.50 237.45 L173.72 236.47 L171.99 235.35 L170.33 234.10 L168.75 232.73 L167.27 231.25 L165.90 229.67 L164.65 228.01 L163.53 226.28 L162.55 224.50 L161.72 222.68 L161.03 220.85 L160.50 219.01 L160.12 217.19 L159.90 215.40 L159.84 213.66 L159.92 211.99 L160.14 210.40 L160.50 208.92 L160.99 207.54 L161.59 206.30 L162.30 205.19 L163.10 204.24 L163.99 203.44 L164.93 202.82 L165.93 202.36 L166.96 202.09 L168.00 202.00 L169.04 202.09 L170.07 202.36 L171.07 202.82 L172.01 203.44 L172.90 204.24 L173.70 205.19 L174.41 206.30 L175.01 207.54 L175.50 208.92 L175.86 210.40 L176.08 211.99 L176.16 213.66 L176.10 215.40 L175.88 217.19 L175.50 219.01 L174.97 220.85 L174.28 222.68 L173.45 224.50 L172.47 226.28 L171.35 228.01 L170.10 229.67 L168.73 231.25 L167.25 232.73 L165.67 234.10 L164.01 235.35 L162.28 236.47 L160.50 237.45 L158.68 238.28 L156.85 238.97 L155.01 239.50 L153.19 239.88 L151.40 240.10 L149.66 240.16 L147.99 240.08 L146.40 239.86 L144.92 239.50 L143.54 239.01 L142.30 238.41 L141.19 237.70 L140.24 236.90 L139.44 236.01 L138.82 235.07 L138.36 234.07 L138.09 233.04 L138.00 232.00 L138.09 230.96 L138.36 229.93 L138.82 228.93 L139.44 227.99 L140.24 227.10 L141.19 226.30 L142.30 225.59 L143.54 224.99 L144.92 224.50 L146.40 224.14 L147.99 223.92 L149.66 223.84 L151.40 223.90 L153.19 224.12 L155.01 224.50 L156.85 225.03 L158.68 225.72 L160.50 226.55 L162.28 227.53 L164.01 228.65 L165.67 229.90 L167.25 231.27 L168.73 232.75 L170.10 234.33 L171.35 235.99 L172.47 237.72 L173.45 239.50 L174.28 241.32 L174.97 243.15 L175.50 244.99 L175.88 246.81 L176.10 248.60 L176.16 250.34 L176.08 252.01 L175.86 253.60 L175.50 255.08 L175.01 256.46 L174.41 257.70 L173.70 258.81 L172.90 259.76 L172.01 260.56 L171.07 261.18 L170.07 261.64 L169.04 261.91 L168.00 262.00 L166.96 261.91 L165.93 261.64 L164.93 261.18 L163.99 260.56 L163.10 259.76 L162.30 258.81 L161.59 257.70 L160.99 256.46 L160.50 255.08 L160.14 253.60 L159.92 252.01 L159.84 250.34 L159.90 248.60 L160.12 246.81 L160.50 244.99 L161.03 243.15 L161.72 241.32 L162.55 239.50 L163.53 237.72 L164.65 235.99 L165.90 234.33 L167.27 232.75 L168.75 231.27 L170.33 229.90 L171.99 228.65 L173.72 227.53 L175.50 226.55 L177.32 225.72 L179.15 225.03 L180.99 224.50 L182.81 224.12 L184.60 223.90 L186.34 223.84 L188.01 223.92 L189.60 224.14 L191.08 224.50 L192.46 224.99 L193.70 225.59 L194.81 226.30 L195.76 227.10 L196.56 227.99 L197.18 228.93 L197.64 229.93 L197.91 230.96 L198.00 232.00 Z" stroke="#F2765A" stroke-width="1.2" opacity="0.72" />
+    <circle cx="168" cy="232" r="32" stroke="#7F8792" stroke-width="0.8" stroke-dasharray="2 3" opacity="0.48" />
+  </g>
+
+  <g class="float-c">
+    <rect x="42" y="176" width="110" height="28" rx="4" fill="#1B1F25" fill-opacity="0.85" stroke="#7F8792" stroke-width="0.85" stroke-opacity="0.55" />
+    <text x="97" y="194" fill="#B9B1A2" font-family="Georgia, 'Times New Roman', 'Palatino Linotype', serif" font-style="italic" font-size="13.5" text-anchor="middle">
+      e<tspan dy="-4" font-size="9.5">i&#960;</tspan><tspan dy="4"> + 1 = 0</tspan>
+    </text>
+  </g>
+
+  <g class="float-d">
+    <text x="92" y="274" fill="#B9B1A2" font-family="Georgia, 'Times New Roman', 'Palatino Linotype', serif" font-style="italic" font-size="13" text-anchor="middle">
+      &#950;(s) = &#8721; n<tspan dy="-4" font-size="9.5">&#8722;s</tspan>
+    </text>
+  </g>
+
+  <!-- Right mathematical ornaments -->
+  <g class="float-b">
+    <!-- Unit circle with (cos theta, sin theta) projection -->
+    <g transform="translate(756, 62)">
+      <circle cx="40" cy="40" r="31" stroke="#7F8792" stroke-width="1" opacity="0.7" />
+      <line x1="4" y1="40" x2="76" y2="40" stroke="#7F8792" stroke-width="0.8" opacity="0.45" />
+      <line x1="40" y1="4" x2="40" y2="76" stroke="#7F8792" stroke-width="0.8" opacity="0.45" />
+      <line x1="40" y1="40" x2="62" y2="18" stroke="#F2765A" stroke-width="1.35" />
+      <line x1="62" y1="18" x2="62" y2="40" stroke="#7F8792" stroke-width="0.9" stroke-dasharray="2.5 2.5" opacity="0.7" />
+      <circle cx="62" cy="18" r="2.6" fill="#F2765A" />
+    </g>
+  </g>
+
+  <g class="float-a">
+    <!-- Euclidean Vesica Piscis construction -->
+    <g transform="translate(668, 200)">
+      <circle cx="34" cy="36" r="23" stroke="#7F8792" stroke-width="0.95" opacity="0.6" />
+      <circle cx="58" cy="36" r="23" stroke="#7F8792" stroke-width="0.95" opacity="0.6" />
+      <polygon points="34,36 58,36 46,15" stroke="#F2765A" stroke-width="1.2" />
+      <circle cx="46" cy="15" r="2.2" fill="#F2765A" />
+    </g>
+  </g>
+
+  <g class="float-d">
+    <rect x="706" y="160" width="128" height="28" rx="4" fill="#1B1F25" fill-opacity="0.85" stroke="#7F8792" stroke-width="0.85" stroke-opacity="0.55" />
+    <text x="770" y="178" fill="#B9B1A2" font-family="Georgia, 'Times New Roman', 'Palatino Linotype', serif" font-style="italic" font-size="13" text-anchor="middle">
+      &#8747; e<tspan dy="-4" font-size="9">&#8722;x&#178;</tspan><tspan dy="4"> dx = &#8730;&#960;</tspan>
+    </text>
+  </g>
+
+  <g class="float-c">
+    <text x="794" y="274" fill="#B9B1A2" font-family="Georgia, 'Times New Roman', 'Palatino Linotype', serif" font-style="italic" font-size="13" text-anchor="middle">
+      &#966; = (1 + &#8730;5) / 2
+    </text>
+  </g>
+
+  <!-- Central focal radial scrim guaranteeing full contrast behind typography -->
+  <ellipse cx="440" cy="162" rx="235" ry="104" fill="url(#center-scrim)" />
+
+  <!-- Central Typography -->
+  <text x="440" y="146" fill="#F2EDE2" font-family="Georgia, 'Times New Roman', 'Palatino Linotype', serif" font-size="50" font-weight="600" letter-spacing="-0.6" text-anchor="middle">
+    Jessica Anabella
+  </text>
+
+  <!-- Compass rubric rule -->
+  <g stroke="#7F8792" stroke-width="1">
+    <line x1="322" y1="169" x2="426" y2="169" opacity="0.65" />
+    <circle cx="440" cy="169" r="5.5" opacity="0.7" />
+    <circle cx="440" cy="169" r="2.4" fill="#F2765A" stroke="none" />
+    <line x1="454" y1="169" x2="558" y2="169" opacity="0.65" />
+  </g>
+
+  <!-- Parametric Lissajous equation -->
+  <text x="440" y="201" fill="#B9B1A2" font-family="Georgia, 'Times New Roman', 'Palatino Linotype', serif" font-style="italic" font-size="15.5" text-anchor="middle">
+    r(t) = (2.4 sin(3t + &#960;/4), 2.1 sin(4t), 1.8 sin(5t))
+  </text>
+</svg>
